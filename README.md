@@ -1,4 +1,4 @@
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/okvicman/Laboratorio_1/blob/main/Laboratorio_1.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/manuelchem/Laboratorio-Pr-ctico-ETL---EDA/blob/main/Laboratorio_1.ipynb)
 
 El dataset contiene información detallada sobre vehículos eléctricos (BEV – Battery Electric Vehicle) e híbridos enchufables (PHEV – Plug-in Hybrid Electric Vehicle) registrados en distintos condados y ciudades del estado de Washington (EE.UU.).
 Cada fila representa un vehículo registrado e incluye datos técnicos, geográficos y administrativos.
